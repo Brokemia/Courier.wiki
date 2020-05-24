@@ -2,7 +2,7 @@ _This is intended to be a more detailed version of the instructions present in t
 
 ### Downloading Courier
 
-The [releases page](https://github.com/Brokemia/Courier/releases) will always have the newest version of courier listed at the top. To download, click assets and then the Courier release .zip with the highest version number. 
+The [releases page](https://github.com/Brokemia/Courier/releases) will always have the newest version of Courier listed at the top. To download, click assets and then the Courier release .zip with the highest version number. 
 You will need to trust the download on some browsers before being allowed to finalize it.
 
 _Windows users might need to right click the file, select "Properties" and then ["Unblock"/"Apply"](https://i.imgur.com/1DLWsmu.png) for the installation to work._
