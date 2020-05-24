@@ -2,12 +2,19 @@ Custom levels for The Messenger are created in the Unity Editor, built into Asse
 
 
 1. Download [Unity Hub](https://unity3d.com/get-unity/download) and install Unity 2017.4
+
 2. Download the [custom level template package](https://drive.google.com/uc?export=download&id=1kqhdbGlnpE6_6RFjS_0ant4Hyu7bGQzC)
+
 3. Open Unity and create a new project
+
 4. Click on Assets -> Import Package -> Custom Package...
+
 ![](https://i.imgur.com/R346bI3.png)
+
 5. In the file selection box, choose the Template.unitypackage you downloaded in step 2 and click "Import" in the box that appears
+
 ![](https://i.imgur.com/k6CmIXr.png)
+
 6. Edit the scene saved in Assets/Scene/3-Scene/Modded or use it as an example to make your own scene.
 
     a. Many aspects of levels, such as tiles and entities, are handled through [Rotorz Tile Systems](https://github.com/rotorz/unity3d-tile-system/). The template contains 5 tile systems. 
@@ -27,10 +34,17 @@ Custom levels for The Messenger are created in the Unity Editor, built into Asse
 ![](https://i.imgur.com/9ORS9hs.png)
 
 When it asks you what you want to save the built scene as, make sure the name you choose is not the same as the template scene and that it ends in `_Build`, NOT `_build`
+
 8. Go to Window -> AssetBundle Browser
+
 ![](https://i.imgur.com/ZOERY3Q.png)
+
 9. Right click in the window that appears, choose Add new bundle, and name your bundle
+
 ![](https://i.imgur.com/oydx0Gi.png)
+
 10. Drag your scene asset into the box on the right side of the window, go to the Build tab in that window, and click the build button
+
 11. Your AssetBundle will be saved to the YourProjectDirectory\AssetBundles\StandaloneWindows folder. Go to that folder and get the AssetBundle and .manifest file for your level. These two files will go in the AssetBundles folder in your mod
+
 12. Load up The Messenger with Courier installed, choose Play Mod Levels from the title screen, and try out your level in-game
