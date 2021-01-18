@@ -7,8 +7,6 @@ Custom levels for The Messenger are created in the Unity Editor, built into Asse
 
 3. Extract the zip you just downloaded
 
-THE FOLLOWING INSTRUCTIONS ARE CURRENTLY BEING UPDATED
-
 4. Use Unity to open the template as a project
 
 ![](https://i.imgur.com/xJyx4eC.png)
