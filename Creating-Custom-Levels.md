@@ -3,9 +3,11 @@ Custom levels for The Messenger are created in the Unity Editor, built into Asse
 
 1. Download [Unity Hub](https://unity3d.com/get-unity/download) and install Unity 2017.4
 
-2. Download the [custom level template package](https://drive.google.com/uc?export=download&id=1kqhdbGlnpE6_6RFjS_0ant4Hyu7bGQzC)
+2. Download the [custom level template](https://drive.google.com/uc?export=download&id=1BcsEKSDjZnLuemx45CMavO8MqXYmoRPO)
 
-3. Open Unity and create a new project
+3. Extract the zip you just downloaded
+
+THE FOLLOWING INSTRUCTIONS ARE CURRENTLY BEING UPDATED
 
 4. Click on Assets -> Import Package -> Custom Package...
 
